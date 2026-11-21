@@ -3,7 +3,7 @@ replicaCount: 1
 revisionHistoryLimit: 3
 image:
   repository: oldentomato/astera-server
-  tag: "sha-e891ef2"
+  tag: "sha-e67ea1e"
   pullPolicy: IfNotPresent
 imagePullSecrets:
   - name: dockerhub-pull
